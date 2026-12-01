@@ -1,5 +1,9 @@
 # Expense Tracker
 
+## Internship Details
+
+**Intern ID:** CITS9940
+
 ## 1. Project Overview
 
 The **Expense Tracker** is a Python-based application that helps users record, manage, and analyze their daily expenses using a CSV file.
